@@ -4,14 +4,13 @@ import java.util.Scanner;
 public class Ejercicio10 {
 
 	 public static int leerEdad(Scanner teclado, int i) {
-	        int edad = 0;
-	        boolean entradaValida = false;
+	        int edad = 0; boolean entradavalida = false;
 	       do {
 	            try {
 	                System.out.printf("Introduce la edad del estudiante #%d (18-35): ", i + 1);
 	                edad = teclado.nextInt();
 	                if (edad >= 18 && edad <= 35) {
-	                    entradaValida = true;
+	                    entradavalida = true;
 	                } else {
 	                    System.out.println(" Edad fuera del rango. Debe estar entre 18 y 35 años.");
 	                }
@@ -19,7 +18,7 @@ public class Ejercicio10 {
 	                System.out.println(" Error: Debes introducir un número entero válido.");
 	                teclado.nextLine();
 	            }
-	        } while (!entradaValida);
+	        } while (!entradavalida);
 	        return edad;
 	    }
 	    public static double calcularMedia(int[] edades) {
